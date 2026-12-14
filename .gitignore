@@ -1,0 +1,33 @@
+# Terraform state: contains secrets in plaintext
+*.tfstate
+*.tfstate.*
+
+# Provider binaries and cached modules
+.terraform/
+
+# Variable files
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+
+# Saved plans and crash logs
+*.tfplan
+tfplan
+crash.log
+crash.*.log
+
+# Local overrides
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Secrets
+.env
+*.pem
+*.key
+
+# Editor and OS noise
+.DS_Store
+.vscode/
+.idea/
